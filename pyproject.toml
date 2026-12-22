@@ -1,5 +1,6 @@
 [project]
 name="dlog"
+version="1.0"
 
 dependencies = [
     "dotenv"
